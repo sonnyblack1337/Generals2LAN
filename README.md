@@ -2,7 +2,13 @@
 
 Private LAN-Runde für bis zu acht Spieler mit der deutschen Steam-Version von Command & Conquer Generals – Zero Hour.
 
-**[Generals 2 Launcher herunterladen](https://github.com/sonnyblack1337/Generals2LAN/releases/latest/download/Generals-2-Launcher.exe)** · [Aktuelle Ausgabe](https://github.com/sonnyblack1337/Generals2LAN/releases/latest)
+**[Bei GitHub anmelden und Launcher herunterladen](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsonnyblack1337%2FGenerals2LAN%2Freleases%2Flatest%2Fdownload%2FGenerals-2-Launcher.exe)**
+
+[Direktdownload für angemeldete Mitglieder](https://github.com/sonnyblack1337/Generals2LAN/releases/latest/download/Generals-2-Launcher.exe) · [Aktuelle Ausgabe](https://github.com/sonnyblack1337/Generals2LAN/releases/latest)
+
+**Fehler 404 beim Download?** Öffne den Link in dem Browser, in dem du mit deinem eingeladenen GitHub-Konto angemeldet bist. Nimm zuerst die Einladung an. Bei einem privaten Repository kann GitHub sonst den Fehler 404 anzeigen. Falls der Download nach der Anmeldung nicht startet, öffne die aktuelle Ausgabe und klicke unter **Assets** auf **Generals-2-Launcher.exe**.
+
+**Ohne GitHub-Konto** kannst du das vollständige Offline-Paket vom Gastgeber verwenden. Entpacke die ganze ZIP und starte **Generals 2 Launcher.exe** im entpackten Ordner. Wähle **Installieren**. Falls nötig, öffne über **Ordner** die mitgelieferte **release.json**. Für diese Installation ist keine GitHub-Anmeldung nötig.
 
 ## Einmal einrichten
 
