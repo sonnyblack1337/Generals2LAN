@@ -1,46 +1,47 @@
-# Generals 2 · Vulkan LAN
+# Generals 2 · Global Warfare 4.2
 
-Inoffizieller Community-Umbau für private LAN-Partien mit bis zu acht Spielern. Du benötigst eine eigene deutsche Steam-Installation von **Command & Conquer Generals – Zero Hour**.
+Inoffizieller Vulkan-Umbau für private LAN-Partien mit **2 bis 10 Spielern**. Du brauchst eine eigene deutsche Steam-Installation von **Command & Conquer Generals – Zero Hour**. Die Mod enthält einen eigenen Launcher. Er lädt die benötigten Pakete direkt von GitHub, auch ohne GitHub-Konto, GenLauncher oder separate Reborn-Installation.
 
-**[Generals-2-Launcher.exe herunterladen](https://github.com/sonnyblack1337/Generals2LAN/releases/latest/download/Generals-2-Launcher.exe)** · [Alle Dateien der aktuellen Ausgabe](https://github.com/sonnyblack1337/Generals2LAN/releases/latest)
+**[Generals-2-Launcher.exe für Windows herunterladen](https://github.com/sonnyblack1337/Generals2LAN/releases/latest/download/Generals-2-Launcher.exe)** · [Änderungen und alle Pakete](https://github.com/sonnyblack1337/Generals2LAN/releases/latest)
 
-Ab Launcher-Ausgabe 4 sind die Downloads frei zugänglich. Du brauchst weder ein GitHub-Konto noch GenLauncher oder eine separate Installation von Reborn.
+## Wenn du bereits mitspielst
 
-## Start in drei Schritten
+Schließe das Spiel. Öffne den **Generals 2 Launcher** über den Desktop und wähle **Updates → GitHub → Updates prüfen → Patch installieren**. Starte den Launcher danach über die Desktop-Verknüpfung neu. Falls dein alter Launcher noch eine private GitHub-Anmeldung verlangt oder die Komplettdatei eine ältere Ausgabe öffnet, lade einmal die EXE oben herunter.
 
-1. Installiere Zero Hour auf Deutsch über Steam. Schließe das Spiel. Halte auf dem Systemlaufwerk etwa 15 GB frei.
-2. Lade die **Generals-2-Launcher.exe** über den Link oben. Die ZIP-Dateien unter Assets sind die Einzelpakete für den Launcher.
-3. Starte die EXE und wähle **Installieren**. Falls die Steam-Bibliothek nicht automatisch gefunden wird, wähle die Datei `Generals.exe` aus dem Zero-Hour-Ordner.
+Bei unveränderten Dateien lädt der Launcher für das Update von der öffentlichen Ausgabe 4 rund 333 MB und von Global Warfare 4.1 rund 62 MB. Er prüft die signierte Versionsliste und die SHA-256-Prüfsummen. Eine einmal installierte Ausgabe kannst du auch offline spielen.
 
-Der Download umfasst bei der Erstinstallation etwa 2,44 GB. Die Steam-Installation bleibt erhalten. Der Launcher prüft die Signatur der Versionsliste und die SHA-256-Prüfsummen der Pakete. Deine zusätzlichen Daten liegen unter `%LOCALAPPDATA%\Generals2LAN`.
+## Neu einrichten
 
-**Wechsel von Ausgabe 3** – Schließe das Spiel und den alten Launcher. Lade einmal die neue EXE herunter und starte sie. Falls du bisher aus einem lokalen Ordner aktualisiert hast, wähle **GitHub**. Klicke **Patch installieren** und öffne danach die Desktop-Verknüpfung erneut. Unveränderte Pakete werden lokal übernommen. Die alte EXE erwartet noch ein privates Repository.
+1. Installiere Zero Hour auf Deutsch über Steam. Schließe das Spiel und halte auf dem Systemlaufwerk etwa 15 GB frei.
+2. Lade die **Generals-2-Launcher.exe** herunter. Beim ersten Start holt der Launcher die Versionsliste von GitHub. Wähle **Installieren** und bei Bedarf die Datei `Generals.exe` aus dem Steam-Ordner von Zero Hour.
+3. Der Launcher lädt rund **2,50 GB** in 34 Paketen. Du musst die ZIP-Dateien unter „Assets“ nicht einzeln entpacken. Starte das Spiel künftig über **Generals 2 Launcher** auf deinem Desktop.
 
-## LAN-Lobby
+Die zusätzlichen Daten liegen unter `%LOCALAPPDATA%\Generals2LAN`. Der Steam-Ordner bleibt unverändert. Für eine Einzelpartie stehen **Gefecht** und **Hauptmenü** zur Verfügung.
 
-Alle müssen sich im selben LAN oder im selben privaten VPN befinden. Für Hamachi zuerst die Verbindung in Hamachi herstellen.
+## Zusammen spielen
+
+Vergleicht vor dem Beitritt eure vollständige **GW42-Kennung**. Ein Klick in der Übersicht kopiert sie. Verbindet alle PCs mit demselben LAN oder privaten VPN. Wer Hamachi nutzt, stellt die Verbindung zuerst in Hamachi her.
 
 | Schritt | Gastgeber | Mitspieler |
 | --- | --- | --- |
-| 1 | Unter **LAN-Lobby** den eigenen Adapter wählen | Den passenden Adapter auf dem eigenen PC wählen |
-| 2 | Spielername und Lobbyname eintragen, 2–8 Plätze wählen und die Lobby erstellen | Eigenen Spielernamen eintragen |
-| 3 | Host-IP und Code privat weitergeben | Host-IP und Code eintragen, beitreten und **Ich bin bereit** anklicken |
-| 4 | Gruppe freigeben, die Spiellobby öffnen und im Spiel eine Partie erstellen | Nach Freigabe die Spiellobby öffnen und die Partie des Gastgebers auswählen |
+| 1 | Unter **LAN-Lobby** den Netzwerkadapter wählen | Den Adapter des gemeinsamen Netzes am eigenen PC wählen |
+| 2 | Einen Namen, 2 bis 10 Plätze und die Karte wählen und die Lobby erstellen | Einen eigenen Spielernamen eintragen |
+| 3 | Die Einladung kopieren und privat teilen | **Einladung einfügen**, beitreten und Bereitschaft bestätigen |
+| 4 | Die Gruppe freigeben, die Spiellobby öffnen und die Partie anlegen | Nach der Freigabe die Spiellobby öffnen und der Partie beitreten |
 
-Der Name darf 2 bis 12 Zeichen aus A–Z, a–z, Ziffern, Bindestrich und Unterstrich enthalten. Die Teilnehmerzahl der Gruppe schließt den Gastgeber ein. Spielplätze, Teams, Fraktionen und Karte legt ihr in der eigentlichen Partie fest. Für acht Spieler eignet sich die Standardkarte **Eisgrat Flanken.map (8)**.
+Die Platzanzahl schließt den Gastgeber ein. Spielernamen dürfen 2 bis 12 Zeichen aus A–Z, a–z, Ziffern, Bindestrich und Unterstrich haben. Die Karte muss für die Anzahl der Plätze ausgelegt sein. Für zehn Spieler eignen sich beispielsweise **Iron Curtain** und **White Divide** unter den Standardkarten. Die Teams und Fraktionen wählt ihr in der Partie.
 
-Der Treffpunkt im Launcher nutzt TCP 42819 am ausgewählten Adapter und ist für vertrauenswürdige private Netze gedacht. Gib weder Host-IP noch Einladungscode öffentlich weiter. Über **Direkt zur Spiellobby** kannst du den Treffpunkt überspringen.
+Der Treffpunkt im Launcher nutzt TCP-Port 42840 am gewählten Adapter. Teilt IP und Einladungscode nur mit eurer Gruppe. Mit **Direkt zur Spiellobby** könnt ihr den Treffpunkt überspringen. Der optionale Chat braucht einen gemeinsamen beschreibbaren Ordner. Nachrichten sind für alle mit Zugriff darauf lesbar.
 
-## Updates und Hilfe
+## Was 4.2 bringt
 
-- Beim Start und regelmäßig im Hintergrund sucht der Launcher nach Updates. Schließe vor einem Update das Spiel, wähle **Patch installieren** und starte den Launcher danach erneut.
-- Bei einer Störung bleibt die installierte Version nutzbar. Über **Ordner** kannst du auch eine vollständige lokale Quelle mit signierter `release.json` auswählen.
-- Der optionale **User-Chat** benötigt einen gemeinsamen beschreibbaren Ordner. Nachrichten sind dort für alle mit Zugriff lesbar. Chatdateien, Spielstände und persönliche Einstellungen gehören nicht in dieses Repository.
-- Solo und Einsätze findest du unten unter **Spielmenü**.
+- Fraktionsabhängige Fassaden, drei sichtbare Schadensstufen und bewegliche Fahrzeugdetails
+- Brandspuren, Rauch, Glut und ausblendende Trümmer ohne Hindernisse für Einheiten
+- KI-Angriffe auf aufgeklärte Depots und Konvois mit Flankenmanövern und Luftunterstützung
+- Die drei Bergefahrzeuge und drei Relais aus 4.1 mit eigenen 3D-Modellen und Baukarten
 
 ## Herkunft und Quellcode
 
 Geänderte, inoffizielle Fassung auf Basis von Generals Modernized 1.2.0 Classic mit Zero Hour Reborn V7 Alpha v0.3 von No-Life Studios, RB8.1.1-Erweiterungen und angepassten Inhalten aus Enhanced und Generals Revolution Project 3.00. Keine Verbindung zu Electronic Arts oder den ursprünglichen Modteams.
 
-Der zur jeweiligen Ausgabe gehörende Programmquellcode ist als [Quellenpaket der Ausgabe 4](https://github.com/sonnyblack1337/Generals2LAN/releases/download/g2-000004/cd01f2af3b66ca081670a11d74e9d338ce37d132d22f5ba4e746966c9e4d1d86.zip) und nach der Installation unter `Quellen` verfügbar. Die Engine enthält die GPLv3 und die Zusatzbedingungen von Electronic Arts unter `Engine/licenses/LICENSE.md`. Die Lizenzhinweise der jeweiligen Komponenten gelten fort. Die Programmlizenzen erstrecken sich nicht pauschal auf fremde Marken, Karten, Modelle und Grafiken.
-
+Der zur jeweiligen Ausgabe gehörende Programmquellcode ist als [Quellenpaket der Ausgabe 6](https://github.com/sonnyblack1337/Generals2LAN/releases/download/g2-000006/7ffc9b13d7fb2b8d933c009c33306c035e673aeb821f19499cb12e649eefa830.zip) und nach der Installation unter `Quellen` verfügbar. Die Engine enthält die GPLv3 und die Zusatzbedingungen von Electronic Arts unter `Engine/licenses/LICENSE.md`. Die Lizenzhinweise der jeweiligen Komponenten gelten fort. Die Programmlizenzen erstrecken sich nicht pauschal auf fremde Marken, Karten, Modelle und Grafiken.
