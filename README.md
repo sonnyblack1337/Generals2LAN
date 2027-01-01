@@ -1,4 +1,4 @@
-# Generals 2 · Global Warfare 8.0
+# Generals 2 · Steel Front 18.1
 
 Inoffizieller Vulkan-Umbau für private LAN-Partien mit **2 bis 10 Spielern**. Du brauchst eine eigene deutsche Steam-Installation von **Command & Conquer Generals – Zero Hour**. Die Mod enthält einen eigenen Launcher. Er lädt die benötigten Pakete direkt von GitHub, auch ohne GitHub-Konto, GenLauncher oder separate Reborn-Installation.
 
@@ -8,19 +8,19 @@ Inoffizieller Vulkan-Umbau für private LAN-Partien mit **2 bis 10 Spielern**. D
 
 Schließe das Spiel. Öffne den **Generals 2 Launcher** über den Desktop und wähle **Updates → GitHub → Updates prüfen → Patch installieren**. Starte den Launcher danach über die Desktop-Verknüpfung neu. Falls dein alter Launcher noch eine private GitHub-Anmeldung verlangt oder die Komplettdatei eine ältere Ausgabe öffnet, lade einmal die EXE oben herunter.
 
-Von 7.0 auf 8.0 lädt der Launcher bei unveränderten Dateien 17 Pakete mit zusammen rund 446 MB. Er prüft die signierte Versionsliste und die SHA-256-Prüfsummen. Eine einmal installierte Ausgabe kannst du auch offline spielen.
+Von 8.0 auf 18.1 lädt der Launcher bei unveränderten Dateien 22 Pakete mit zusammen rund 883 MB. Von 18.0 aus sind es vier Pakete mit rund 125 MB. Er prüft die signierte Versionsliste und die SHA-256-Prüfsummen. Eine einmal installierte Ausgabe kannst du auch offline spielen.
 
 ## Neu einrichten
 
 1. Installiere Zero Hour auf Deutsch über Steam. Schließe das Spiel und halte auf dem Systemlaufwerk etwa 15 GB frei.
 2. Lade die **Generals-2-Launcher.exe** herunter. Beim ersten Start holt der Launcher die Versionsliste von GitHub. Wähle **Installieren** und bei Bedarf die Datei `Generals.exe` aus dem Steam-Ordner von Zero Hour.
-3. Der Launcher lädt rund **2,58 GB** in 34 Paketen. Du musst die ZIP-Dateien unter „Assets“ nicht einzeln entpacken. Starte das Spiel künftig über **Generals 2 Launcher** auf deinem Desktop.
+3. Der Launcher lädt rund **2,91 GB** in 34 Paketen. Du musst die ZIP-Dateien unter „Assets“ nicht einzeln entpacken. Starte das Spiel künftig über **Generals 2 Launcher** auf deinem Desktop.
 
 Die zusätzlichen Daten liegen unter `%LOCALAPPDATA%\Generals2LAN`. Der Steam-Ordner bleibt unverändert. Für eine Einzelpartie stehen **Gefecht** und **Hauptmenü** zur Verfügung.
 
 ## Zusammen spielen
 
-Vergleicht vor dem Beitritt eure vollständige **GW80-Kennung**. Ein Klick in der Übersicht kopiert sie. Verbindet alle PCs mit demselben LAN oder privaten VPN. Wer Hamachi nutzt, stellt die Verbindung zuerst in Hamachi her.
+Vergleicht vor dem Beitritt eure vollständige **GW181-Kennung**. Für 18.1 lautet sie `GW181-d7d9f8d8726236ec3b653457`. Erstellt nach dem Update eine neue Einladung. Ein Klick in der Übersicht kopiert sie. Verbindet alle PCs mit demselben LAN oder privaten VPN. Wer Hamachi nutzt, stellt die Verbindung zuerst in Hamachi her.
 
 | Schritt | Gastgeber | Mitspieler |
 | --- | --- | --- |
@@ -33,20 +33,19 @@ Die Platzanzahl schließt den Gastgeber ein. Spielernamen dürfen 2 bis 12 Zeich
 
 Der Treffpunkt im Launcher nutzt TCP-Port 42840 am gewählten Adapter. Teilt IP und Einladungscode nur mit eurer Gruppe. Mit **Direkt zur Spiellobby** könnt ihr den Treffpunkt überspringen. Der optionale Chat braucht einen gemeinsamen beschreibbaren Ordner. Nachrichten sind für alle mit Zugriff darauf lesbar.
 
-## Neu in 8.0 · Modern Warfare
+## Neu in 18.1 · Combat Atmosphere
 
-**Drohnen und Träger.** Der Pionier baut Drohnenzentrale und Schützengraben. Eine Aufklärungsdrohne markiert die Abwurfzone für Fallschirmjäger. Flugzeugträger fertigen Drohnen und Lufttransporter auf See. Mit einem Störfahrzeug unterbrichst du das gegnerische Radar. Wähle eine einzelne Spezialeinheit und drücke **Strg + Umschalt + T**.
+* **Filmmodus** Drücke im Gefecht **Strg + Umschalt + F11**, um das HUD aus- und wieder einzublenden. Die Partie läuft weiter. Strg + Mausrad dreht die Kamera in 5°-Schritten. Mit zusätzlicher Umschalttaste sind es 1°. Sicht und Kartengrenzen gelten weiterhin.
+* **Gefechtslicht** An den Rohren der Panzer flackert Mündungsfeuer auf. Leuchtspuren sind bei Dunkelheit besonders gut zu sehen. Schwere Einschläge beleuchten kurz die Umgebung und können die Kamera erschüttern. Flugzeuge und Gebäude tragen Positionslichter. Kettenfahrzeuge wirbeln Staub auf.
+* **Warnungen** Ein roter Impuls an der Funkmeldung warnt vor Angriffen auf deine Basis. Beförderungen und Trefferserien haben eigene Akzente. Mit **HUD / Ruhig** entfallen das Kamerabeben und ein Teil der bewegten Effekte.
+* **Grafikprofil Ausgewogen** Das vierte Profil bietet 2× Kantenglättung und bis zu 4.000 Partikel. Die bisherigen Profile und die Lautstärken bleiben erhalten.
 
-**Wirtschaft.** Unter **Strg + Umschalt + K → Handel** finanzierst du gemeinsame Forschung, sicherst Konvois oder nimmst einen Kredit auf. Ein Partner kann seine Radardaten gezielt freigeben. Waffenruhen können eine, zwei oder fünf Minuten dauern.
+### Für Spieler, die von 8.0 kommen
 
-**Einsätze.** Die fünf neuen Zehnspielerkarten heißen Black Rain, Pacific Conflict, Desert Thunder, Frozen Empire und Dead Zone. Umkämpft den Hügel, verteidigt ein Startquartier gegen sechs Wellen oder kämpft im Koop gegen mehrere KI-Armeen. Der erste menschliche Platz kann die Regeln in den ersten 30 Sekunden ändern. Das Handbuch unter **Esc** erklärt die Neuerungen in den Kapiteln 61 bis 75.
-
-**Grafik und KI.** Sichtbare Werkhallen, bewegte Fahrwerke, Trümmereffekte und lokale Wetterprofile ergänzen die Vulkan-Darstellung. Computergegner können Nachschubwege angreifen und ihre Kräfte auf zwei getrennte Ziele verteilen. „Insane General“ ist optional.
-
-**Launcher 3.0.** Die Suche nach offenen Runden verwendet lokales Multicast über UDP 42841. Für die Lobby gilt TCP 42840. Bei VPNs ohne Multicast funktioniert die private Einladung weiterhin. Der Discord-Knopf kopiert die Einladung und öffnet Discord. Ihr entscheidet selbst, wem ihr sie schickt. Die Freundesrangliste ist freiwillig und nutzt den gemeinsam eingerichteten Chatordner.
+Die Zwischenstände sind enthalten. Dazu gehören die überarbeiteten Armeen und Gebäude, der deutsche Kommandofunk für 13 Generäle, neue Kampagnenfunktionen und die überarbeiteten Landschaften mit animiertem Gras, Wasserreflexionen, Kettenspuren, Kratern und Wettereffekten. Gegenüber 18.0 bleiben Spielregeln und Einheitenwerte unverändert.
 
 ## Herkunft und Quellcode
 
 Geänderte, inoffizielle Fassung auf Basis von Generals Modernized 1.2.0 Classic mit Zero Hour Reborn V7 Alpha v0.3 von No-Life Studios, RB8.1.1-Erweiterungen und angepassten Inhalten aus Enhanced und Generals Revolution Project 3.00. Keine Verbindung zu Electronic Arts oder den ursprünglichen Modteams.
 
-Der zur jeweiligen Ausgabe gehörende Programmquellcode ist als [Quellenpaket der Ausgabe 12](https://github.com/sonnyblack1337/Generals2LAN/releases/download/g2-000012/efb9fd751455c123c805c64172720e646cf71883d61137967fe89a9d88d5e490.zip) und nach der Installation unter `Quellen` verfügbar. Die Engine enthält die GPLv3 und die Zusatzbedingungen von Electronic Arts unter `Engine/licenses/LICENSE.md`. Die Lizenzhinweise der jeweiligen Komponenten gelten fort. Die Programmlizenzen erstrecken sich nicht pauschal auf fremde Marken, Karten, Modelle und Grafiken.
+Der zur jeweiligen Ausgabe gehörende Programmquellcode ist als [Quellenpaket der Ausgabe 28](https://github.com/sonnyblack1337/Generals2LAN/releases/download/g2-000028/5796c74556dda385843ced0f539807452c67616b293ac4396bde158e53698b7f.zip) und nach der Installation unter `Quellen` verfügbar. Die Engine enthält die GPLv3 und die Zusatzbedingungen von Electronic Arts unter `Engine/licenses/LICENSE.md`. Die Lizenzhinweise der jeweiligen Komponenten gelten fort. Die Programmlizenzen erstrecken sich nicht pauschal auf fremde Marken, Karten, Modelle und Grafiken.
