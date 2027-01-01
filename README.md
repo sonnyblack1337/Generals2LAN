@@ -1,4 +1,4 @@
-# Generals 2 · Steel Front 18.1
+# Generals 2 · Steel Front 18.3
 
 Inoffizieller Vulkan-Umbau für private LAN-Partien mit **2 bis 10 Spielern**. Du brauchst eine eigene deutsche Steam-Installation von **Command & Conquer Generals – Zero Hour**. Die Mod enthält einen eigenen Launcher. Er lädt die benötigten Pakete direkt von GitHub, auch ohne GitHub-Konto, GenLauncher oder separate Reborn-Installation.
 
@@ -8,7 +8,7 @@ Inoffizieller Vulkan-Umbau für private LAN-Partien mit **2 bis 10 Spielern**. D
 
 Schließe das Spiel. Öffne den **Generals 2 Launcher** über den Desktop und wähle **Updates → GitHub → Updates prüfen → Patch installieren**. Starte den Launcher danach über die Desktop-Verknüpfung neu. Falls dein alter Launcher noch eine private GitHub-Anmeldung verlangt oder die Komplettdatei eine ältere Ausgabe öffnet, lade einmal die EXE oben herunter.
 
-Von 8.0 auf 18.1 lädt der Launcher bei unveränderten Dateien 22 Pakete mit zusammen rund 883 MB. Von 18.0 aus sind es vier Pakete mit rund 125 MB. Er prüft die signierte Versionsliste und die SHA-256-Prüfsummen. Eine einmal installierte Ausgabe kannst du auch offline spielen.
+Von 18.1 auf 18.3 lädt der Launcher bei unveränderten Dateien 5 Pakete mit zusammen rund 144 MB. Von 8.0 aus sind es 22 Pakete mit rund 883 MB. Er prüft die signierte Versionsliste und die SHA-256-Prüfsummen. Eine einmal installierte Ausgabe kannst du auch offline spielen.
 
 ## Neu einrichten
 
@@ -20,7 +20,7 @@ Die zusätzlichen Daten liegen unter `%LOCALAPPDATA%\Generals2LAN`. Der Steam-Or
 
 ## Zusammen spielen
 
-Vergleicht vor dem Beitritt eure vollständige **GW181-Kennung**. Für 18.1 lautet sie `GW181-d7d9f8d8726236ec3b653457`. Erstellt nach dem Update eine neue Einladung. Ein Klick in der Übersicht kopiert sie. Verbindet alle PCs mit demselben LAN oder privaten VPN. Wer Hamachi nutzt, stellt die Verbindung zuerst in Hamachi her.
+Vergleicht vor dem Beitritt eure vollständige **GW183-Kennung**. Für 18.3 lautet sie `GW183-a0dcaaaa05008d8760fb370c`. Erstellt nach dem Update eine neue Einladung. Ein Klick in der Übersicht kopiert sie. Verbindet alle PCs mit demselben LAN oder privaten VPN. Wer Hamachi nutzt, stellt die Verbindung zuerst in Hamachi her.
 
 | Schritt | Gastgeber | Mitspieler |
 | --- | --- | --- |
@@ -33,7 +33,31 @@ Die Platzanzahl schließt den Gastgeber ein. Spielernamen dürfen 2 bis 12 Zeich
 
 Der Treffpunkt im Launcher nutzt TCP-Port 42840 am gewählten Adapter. Teilt IP und Einladungscode nur mit eurer Gruppe. Mit **Direkt zur Spiellobby** könnt ihr den Treffpunkt überspringen. Der optionale Chat braucht einen gemeinsamen beschreibbaren Ordner. Nachrichten sind für alle mit Zugriff darauf lesbar.
 
-## Neu in 18.1 · Combat Atmosphere
+## Neu in 18.3 · Militärflugplatz und Munition
+
+### Flugzeuge vom Pionier
+
+Der kleine Militärflugplatz verwendete dieselbe Befehlsleiste wie eine Mauer. Jetzt wählst du bei allen Armeen direkt am Flugplatz zwischen vier Luftfahrzeugen.
+
+| Einheit | Rolle |
+| --- | --- |
+| Fink | Aufklärung und Tarnortung |
+| Lanze | Angriffe auf Boden- und Seeziele |
+| Atlas | Transport von Infanterie und Fahrzeugen |
+| Falke | Abfangen gegnerischer Flugzeuge |
+
+Die vier Bilder stehen links unten im Baumenü. Oben findest du Fink und Atlas, darunter Lanze und Falke. Du kannst bis zu vier Aufträge einreihen und einen Sammelpunkt setzen. Auch nach dem Betonausbau bleiben die vier Bauoptionen verfügbar. Diese Fluggeräte haben kein Zeitlimit. **Strg + Umschalt + T** ruft zusätzlich zwei Kampfdrohnen für 40 Sekunden. Für Jets, die eine Startbahn brauchen, baust du das große Flugfeld.
+
+### Unbegrenzte Munition für alle Armeen
+
+Der chinesische Overlord konnte mitten im Gefecht das Feuer einstellen. Kanone und Gatling verbrauchten einen gemeinsamen Vorrat von 120 Punkten. War dieser leer, half auch ein volles Magazin nicht mehr.
+
+* Bodenfahrzeuge, Schiffe und ausgefahrene Artillerie feuern ohne Munitionsnachschub weiter. Das gilt für alle 13 Armeen und die KI. Auch das Limit von zwölf Granaten pro Artilleriestellung entfällt.
+* **Feuerpausen** Magazine laden wie gewohnt nach. Der Abstand zwischen Salven, die Rückkehr zum Flugplatz für entsprechend ausgerüstete Flugzeuge und die Regeln für Spezialfähigkeiten und Einwegwaffen bleiben erhalten.
+* **Versorgung** Nachschubfahrzeuge reparieren weiterhin im Feld und liefern bei aktivierter Treibstoffregel Kraftstoff. „Munition ausgeben“ erhöht vorübergehend die Feuerrate. Die KI fordert keinen Nachschub für leere Munitionsreserven mehr an.
+* **Anzeige und Hilfe** Die Munitionsanzeige, der Guide im Spiel und die Launcher-Hilfe erklären die neue Regel. Starte nach dem Update ein neues Gefecht.
+
+## Aus 18.1 · Combat Atmosphere
 
 * **Filmmodus** Drücke im Gefecht **Strg + Umschalt + F11**, um das HUD aus- und wieder einzublenden. Die Partie läuft weiter. Strg + Mausrad dreht die Kamera in 5°-Schritten. Mit zusätzlicher Umschalttaste sind es 1°. Sicht und Kartengrenzen gelten weiterhin.
 * **Gefechtslicht** An den Rohren der Panzer flackert Mündungsfeuer auf. Leuchtspuren sind bei Dunkelheit besonders gut zu sehen. Schwere Einschläge beleuchten kurz die Umgebung und können die Kamera erschüttern. Flugzeuge und Gebäude tragen Positionslichter. Kettenfahrzeuge wirbeln Staub auf.
@@ -42,10 +66,10 @@ Der Treffpunkt im Launcher nutzt TCP-Port 42840 am gewählten Adapter. Teilt IP 
 
 ### Für Spieler, die von 8.0 kommen
 
-Die Zwischenstände sind enthalten. Dazu gehören die überarbeiteten Armeen und Gebäude, der deutsche Kommandofunk für 13 Generäle, neue Kampagnenfunktionen und die überarbeiteten Landschaften mit animiertem Gras, Wasserreflexionen, Kettenspuren, Kratern und Wettereffekten. Gegenüber 18.0 bleiben Spielregeln und Einheitenwerte unverändert.
+Die Zwischenstände sind enthalten. Dazu gehören die überarbeiteten Armeen und Gebäude, der deutsche Kommandofunk für 13 Generäle, neue Kampagnenfunktionen und die überarbeiteten Landschaften mit animiertem Gras, Wasserreflexionen, Kettenspuren, Kratern und Wettereffekten.
 
 ## Herkunft und Quellcode
 
 Geänderte, inoffizielle Fassung auf Basis von Generals Modernized 1.2.0 Classic mit Zero Hour Reborn V7 Alpha v0.3 von No-Life Studios, RB8.1.1-Erweiterungen und angepassten Inhalten aus Enhanced und Generals Revolution Project 3.00. Keine Verbindung zu Electronic Arts oder den ursprünglichen Modteams.
 
-Der zur jeweiligen Ausgabe gehörende Programmquellcode ist als [Quellenpaket der Ausgabe 28](https://github.com/sonnyblack1337/Generals2LAN/releases/download/g2-000028/5796c74556dda385843ced0f539807452c67616b293ac4396bde158e53698b7f.zip) und nach der Installation unter `Quellen` verfügbar. Die Engine enthält die GPLv3 und die Zusatzbedingungen von Electronic Arts unter `Engine/licenses/LICENSE.md`. Die Lizenzhinweise der jeweiligen Komponenten gelten fort. Die Programmlizenzen erstrecken sich nicht pauschal auf fremde Marken, Karten, Modelle und Grafiken.
+Der zur jeweiligen Ausgabe gehörende Programmquellcode ist als [Quellenpaket der Ausgabe 30](https://github.com/sonnyblack1337/Generals2LAN/releases/download/g2-000030/319a3acd6a01cbe473ec1041ef72345e64d05b50d1c317c143803acfb36ce980.zip) und nach der Installation unter `Quellen` verfügbar. Die Engine enthält die GPLv3 und die Zusatzbedingungen von Electronic Arts unter `Engine/licenses/LICENSE.md`. Die Lizenzhinweise der jeweiligen Komponenten gelten fort. Die Programmlizenzen erstrecken sich nicht pauschal auf fremde Marken, Karten, Modelle und Grafiken.
